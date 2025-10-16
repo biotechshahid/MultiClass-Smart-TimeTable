@@ -1,0 +1,5 @@
+{
+  "name": "Smart Timetable Dashboard",
+  "description": "A smart, colorful, and dynamic timetable management app that uses a master timetable as the control source for all other timetables (professor-wise, class-wise, and subject-wise). It supports automatic synchronization, AI-powered conflict detection, and a color-coded visual presentation.",
+  "requestFramePermissions": []
+}
